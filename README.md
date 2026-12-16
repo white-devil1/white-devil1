@@ -141,8 +141,8 @@ Salesforce (LWC, Apex, SOQL), Git, GitHub Actions, Postman, VS Code.
 ## GitHub stats
 
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=white-devil1&theme=tokyonight&background=141E30&ring=7aa2f7&fire=DD0031&hide_border=true&border_radius=8" alt="GitHub streak"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=white-devil1&layout=donut-vertical&theme=tokyonight&bg_color=141E30&hide_border=true&border_radius=8&langs_count=6&exclude_repo=white-devil1" alt="Top languages"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=white-devil1&theme=tokyonight&background=141E30&ring=7aa2f7&fire=DD0031&hide_border=true&border_radius=8" alt="GitHub streak"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=white-devil1&layout=donut&theme=tokyonight&bg_color=141E30&hide_border=true&border_radius=8&langs_count=6&exclude_repo=white-devil1" alt="Top languages"/>
 </p>
 
 ---
