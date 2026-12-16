@@ -15,37 +15,39 @@ Full-Stack Software Engineer with **4+ years** of experience building web applic
 - 🛠 I build open-source tools for Angular developers
 - 🎯 I care about clean code, system design and performance
 
-## Open-source packages
+## Featured project
 
-### [ng-zoneless-doctor](https://github.com/white-devil1/ng-zoneless-doctor)
+<a href="https://github.com/white-devil1/ng-zoneless-doctor"><b>ng-zoneless-doctor</b></a> · find what will break before you remove zone.js from your Angular app.
 
 [![npm](https://img.shields.io/npm/v/ng-zoneless-doctor?color=CB3837&logo=npm)](https://www.npmjs.com/package/ng-zoneless-doctor)
 [![downloads](https://img.shields.io/npm/dt/ng-zoneless-doctor?color=2b7489)](https://www.npmjs.com/package/ng-zoneless-doctor)
+[![CI](https://github.com/white-devil1/ng-zoneless-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/white-devil1/ng-zoneless-doctor/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/ng-zoneless-doctor)](https://github.com/white-devil1/ng-zoneless-doctor/blob/main/LICENSE)
 
-Find what will break before you remove zone.js from your Angular app. Scans your code and dependencies, gives a readiness score and a fix for each problem. Works with Angular 2 to the latest version and runs in CI.
+- Scans your code and your dependencies
+- Gives a readiness score and a fix for each problem
+- Works with Angular 2 to the latest version, and runs in CI
 
 ```bash
 npx ng-zoneless-doctor
 ```
 
-### [ngx-signal-toast](https://github.com/white-devil1/ngx-signal-toast-workspace)
+## npm packages
 
-[![npm](https://img.shields.io/npm/v/ngx-signal-toast?color=CB3837&logo=npm)](https://www.npmjs.com/package/ngx-signal-toast)
-[![downloads](https://img.shields.io/npm/dt/ngx-signal-toast?color=2b7489)](https://www.npmjs.com/package/ngx-signal-toast)
-[![stars](https://img.shields.io/github/stars/white-devil1/ngx-signal-toast-workspace?style=flat&logo=github)](https://github.com/white-devil1/ngx-signal-toast-workspace)
+<!-- PACKAGES:START -->
+| Package | What it does | npm |
+|---|---|---|
+| [**ng-zoneless-doctor**](https://github.com/white-devil1/ng-zoneless-doctor) | Find what will break before you remove zone.js from your Angular app. Readiness score and a fix for each problem. | [![version](https://img.shields.io/npm/v/ng-zoneless-doctor?color=CB3837&label=&logo=npm)](https://www.npmjs.com/package/ng-zoneless-doctor) [![downloads](https://img.shields.io/npm/dt/ng-zoneless-doctor?color=2b7489&label=downloads)](https://www.npmjs.com/package/ng-zoneless-doctor) |
+| [**ngx-signal-toast**](https://github.com/white-devil1/ngx-signal-toast-workspace) | Signal-first toast notifications for Angular. Zoneless ready, SSR safe, zero dependencies. | [![version](https://img.shields.io/npm/v/ngx-signal-toast?color=CB3837&label=&logo=npm)](https://www.npmjs.com/package/ngx-signal-toast) [![downloads](https://img.shields.io/npm/dt/ngx-signal-toast?color=2b7489&label=downloads)](https://www.npmjs.com/package/ngx-signal-toast) |
+| [**transla-x**](https://www.npmjs.com/package/transla-x) | Angular translation library: service, pipe and interceptor for loading translations at runtime. | [![version](https://img.shields.io/npm/v/transla-x?color=CB3837&label=&logo=npm)](https://www.npmjs.com/package/transla-x) [![downloads](https://img.shields.io/npm/dt/transla-x?color=2b7489&label=downloads)](https://www.npmjs.com/package/transla-x) |
 
-Signal-first toast notifications for Angular. Zoneless ready, SSR safe, zero dependencies, easy theming.
+<sub>Updated automatically from [npm](https://www.npmjs.com/~lumossparrow).</sub>
+<!-- PACKAGES:END -->
 
-```bash
-npm install ngx-signal-toast
-```
-
-### More
+## Other projects
 
 | Project | What it does |
 |---|---|
-| [transla-x](https://www.npmjs.com/package/transla-x) | Angular translation library: service, pipe and interceptor for loading translations at runtime |
 | [LumiFlow](https://github.com/white-devil1/LumiFlow) | Web app that turns image collections into clean, shareable PDF documents |
 | [angular-routemaster](https://github.com/white-devil1/angular-routemaster) | Hands-on tutorial for Angular routing, navigation and lazy loading |
 
@@ -74,6 +76,17 @@ npm install ngx-signal-toast
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+
+## GitHub activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=white-devil1&theme=tokyo-night&bg_color=141E30&color=c0caf5&line=7aa2f7&point=ffffff&area=true&area_color=243B55&hide_border=true&radius=8&custom_title=Contributions%20in%20the%20last%2030%20days" alt="Contribution graph"/>
+</p>
+
+<p align="center">
+  <img height="160" src="https://streak-stats.demolab.com?user=white-devil1&theme=tokyonight&background=141E30&ring=7aa2f7&fire=DD0031&currStreakLabel=7aa2f7&hide_border=true&border_radius=8" alt="GitHub streak"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=white-devil1&layout=compact&theme=tokyonight&bg_color=141E30&hide_border=true&border_radius=8&langs_count=6&exclude_repo=white-devil1" alt="Top languages"/>
+</p>
 
 ## What I focus on
 
