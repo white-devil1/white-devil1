@@ -97,9 +97,9 @@ This list updates itself every day from npm, so new packages show up here on the
 <!-- PACKAGES:START -->
 | Package | What it does | npm |
 |---|---|---|
-| [**ng-zoneless-doctor**](https://github.com/white-devil1/ng-zoneless-doctor) | Find what will break before you remove zone.js from your Angular app. Readiness score and a fix for each problem. | [![version](https://img.shields.io/npm/v/ng-zoneless-doctor?color=CB3837&label=&logo=npm)](https://www.npmjs.com/package/ng-zoneless-doctor) [![downloads](https://img.shields.io/npm/dt/ng-zoneless-doctor?color=2b7489&label=downloads)](https://www.npmjs.com/package/ng-zoneless-doctor) |
 | [**ngx-signal-toast**](https://github.com/white-devil1/ngx-signal-toast-workspace) | Signal-first toast notifications for Angular. Zoneless ready, SSR safe, zero dependencies. | [![version](https://img.shields.io/npm/v/ngx-signal-toast?color=CB3837&label=&logo=npm)](https://www.npmjs.com/package/ngx-signal-toast) [![downloads](https://img.shields.io/npm/dt/ngx-signal-toast?color=2b7489&label=downloads)](https://www.npmjs.com/package/ngx-signal-toast) |
 | [**transla-x**](https://www.npmjs.com/package/transla-x) | Angular translation library: service, pipe and interceptor for loading translations at runtime. | [![version](https://img.shields.io/npm/v/transla-x?color=CB3837&label=&logo=npm)](https://www.npmjs.com/package/transla-x) [![downloads](https://img.shields.io/npm/dt/transla-x?color=2b7489&label=downloads)](https://www.npmjs.com/package/transla-x) |
+| [**ng-zoneless-doctor**](https://github.com/white-devil1/ng-zoneless-doctor) | Find what will break before you remove zone.js from your Angular app. Readiness score and a fix for each problem. | [![version](https://img.shields.io/npm/v/ng-zoneless-doctor?color=CB3837&label=&logo=npm)](https://www.npmjs.com/package/ng-zoneless-doctor) [![downloads](https://img.shields.io/npm/dt/ng-zoneless-doctor?color=2b7489&label=downloads)](https://www.npmjs.com/package/ng-zoneless-doctor) |
 
 <sub>Updated automatically from [npm](https://www.npmjs.com/~lumossparrow).</sub>
 <!-- PACKAGES:END -->
